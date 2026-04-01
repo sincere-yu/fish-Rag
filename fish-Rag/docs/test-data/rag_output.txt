@@ -1,0 +1,6 @@
+
+**回答：** RAG（检索增强生成）是一种结合信息检索与语言模型生成的技术，允许AI基于特定知识库回答问题，而不仅仅是依赖其训练数据。根据参考文档： 
+
+> RAG (Retrieval-Augmented Generation) is a technique that combines information retrieval with language model generation. It allows AI to answer questions based on a knowledge base rather than just its training data。引用来源：[test.txt]
+
+此外，该技术结合了文档处理、嵌入生成和向量数据库存储等步骤，适用于构建私有文档的问答系统。引用来源：[test.txt]
